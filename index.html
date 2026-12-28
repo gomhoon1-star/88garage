@@ -152,6 +152,12 @@ figure img{border-radius:0}
 .place .txt{padding:26px 24px 40px;max-width:1168px;margin:0 auto}.place .txt p{max-width:32em}
 .duo{display:grid;gap:3px}.duo figcaption{margin:0;padding:12px 24px 26px;font-weight:400;font-size:16px;color:#D5D9DE}
 @media(min-width:761px){.lead img{aspect-ratio:auto;height:640px}.duo{grid-template-columns:repeat(2,1fr)}}
+.n .place h2{font-size:clamp(40px,11.4vw,64px);line-height:1.2;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+.place .txt{padding:40px 24px 52px}.place .hit{color:#fff;font-weight:900;font-size:clamp(31px,8.8vw,46px);line-height:1.36;letter-spacing:-.035em}
+.place .hit b,.duo figcaption b{font-weight:900;background:linear-gradient(transparent 60%,var(--o) 60% 94%,transparent 94%)}
+.place .go2{margin-top:14px;color:#fff;font-weight:700;font-size:18px}
+.duo figure{position:relative}.duo figure::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(12,12,14,.88))}
+.duo figcaption{position:absolute;z-index:1;left:0;right:0;bottom:0;margin:0;padding:0 24px 22px;color:#fff;font-weight:900;font-size:clamp(27px,7.4vw,36px);line-height:1.3;letter-spacing:-.035em}
 /* 달력 */
 .cal .w{display:grid;gap:36px 80px;align-items:center}.cal .sub{color:var(--t)}
 .cal table{width:100%;max-width:460px;border:0;table-layout:fixed;border-collapse:collapse;text-align:center;font-variant-numeric:tabular-nums}
@@ -195,13 +201,13 @@ figure img{border-radius:0}
 <div class="row" tabindex="0" aria-label="판매 중인 바이크 사진, 옆으로 넘겨 보기"><figure><img src="img/sale3.webp" srcset="img/sale3-s.webp 480w, img/sale3.webp 560w" sizes="(max-width:760px) 74vw, 280px" width="560" height="700" loading="lazy" decoding="async" alt="파란색 야마하 R3 정면"><figcaption>야마하 R3</figcaption></figure><figure><img src="img/sale1.webp" srcset="img/sale1-s.webp 480w, img/sale1.webp 560w" sizes="(max-width:760px) 74vw, 280px" width="560" height="700" loading="lazy" decoding="async" alt="88GARAGE 간판 아래 탑박스를 단 검정 혼다 PCX"><figcaption>혼다 PCX 블랙</figcaption></figure><figure><img src="img/sale4.webp" srcset="img/sale4-s.webp 480w, img/sale4.webp 560w" sizes="(max-width:760px) 74vw, 280px" width="560" height="700" loading="lazy" decoding="async" alt="전조등을 켠 회색 CFMOTO 어드벤처 바이크 정면"><figcaption>CFMOTO 어드벤처</figcaption></figure><figure><img src="img/sale2.webp" srcset="img/sale2-s.webp 480w, img/sale2.webp 560w" sizes="(max-width:760px) 74vw, 280px" width="560" height="700" loading="lazy" decoding="async" alt="88GARAGE 간판 아래 회색 혼다 PCX"><figcaption>혼다 PCX 그레이</figcaption></figure></div>
 <div class="ft"><p>1월에 맡기시면 내 바이크도 이 자리에 올라갑니다.<br>구매 문의는 <a href="tel:050713178315">0507-1317-8315</a></p></div></section>
 <section class="place" data-s="6 매장 사진"><figure class="lead"><img src="img/bikes.webp" srcset="img/bikes-s.webp 480w, img/bikes.webp 840w" sizes="100vw" width="840" height="560" loading="lazy" decoding="async" alt="실내에 한 줄로 세워둔 스쿠터와 스포츠 바이크, 클래식 바이크"><figcaption><h2>내 바이크가<br>머무는 곳입니다</h2></figcaption></figure>
-<div class="txt"><p>비바람 없는 실내에 세워둡니다. 맡기기 전에 직접 와서 보셔도 됩니다.</p></div>
-<div class="duo"><figure><img src="img/front.webp" srcset="img/front-s.webp 480w, img/front.webp 840w" sizes="100vw" width="840" height="560" loading="lazy" decoding="async" alt="붉은 패널과 유리로 된 88개러지 정면과 불 켜진 간판"><figcaption>88개러지 정면</figcaption></figure><figure><img src="img/workshop.webp" srcset="img/workshop-s.webp 480w, img/workshop.webp 840w" sizes="100vw" width="840" height="560" loading="lazy" decoding="async" alt="리프트 위에 올라간 바이크 두 대와 타이어, 공구함이 있는 정비 공간"><figcaption>바로 옆 정비 공간</figcaption></figure></div></section>
+<div class="txt"><p class="hit"><b>비바람 없는 실내</b>에<br>세워둡니다</p><p class="go2">맡기기 전에 직접 와서 보셔도 됩니다.</p></div>
+<div class="duo"><figure><img src="img/front.webp" srcset="img/front-s.webp 480w, img/front.webp 840w" sizes="100vw" width="840" height="560" loading="lazy" decoding="async" alt="붉은 패널과 유리로 된 88개러지 정면과 불 켜진 간판"><figcaption>88개러지 <b>정면</b></figcaption></figure><figure><img src="img/workshop.webp" srcset="img/workshop-s.webp 480w, img/workshop.webp 840w" sizes="100vw" width="840" height="560" loading="lazy" decoding="async" alt="리프트 위에 올라간 바이크 두 대와 타이어, 공구함이 있는 정비 공간"><figcaption>88개러지 <b>정비 공간</b></figcaption></figure></div></section>
 <section class="cal" id="season" data-s="7 왜 1월인가"><div class="w"><div><h2>팔리는 날은 몰라도<br>맡기는 날은 고릅니다</h2><p class="sub">1월 31일까지 맡기시면 3월에 팔려도, 4월에 팔려도 5%입니다. 2월 1일부터는 이 조건으로 계약할 수 없습니다.</p></div>
 <table><caption>2027년 1월</caption><tr><th scope="col">일</th><th scope="col">월</th><th scope="col">화</th><th scope="col">수</th><th scope="col">목</th><th scope="col">금</th><th scope="col">토</th></tr><tr><td></td><td></td><td></td><td></td><td></td><td class="hol">1</td><td>2</td></tr><tr><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr><tr><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td></tr><tr><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td></tr><tr><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td></tr><tr><td class="last">31<svg viewBox="0 0 62 56" fill="none" stroke="#D7141A" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M45 7C31 1 9 6 5 25 2 43 19 53 35 51 51 49 60 37 56 23 53 11 39 5 24 9"/></svg></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table></div></section>
 <section class="swap" id="compare" data-s="9 비교표"><div class="w"><h2>사진도, 네고도, 계약도<br>이제 저희 일입니다</h2><ul>
 <li><s>직접 세차하고 촬영</s><b>무료로 세차하고 찍어드립니다</b></li>
-<li><s>여러 곳에 일일이 등록</s><b>인스타, 바튜매, 당근, 블로그에 올립니다</b></li>
+<li><s>여러 곳에 일일이 등록</s><b>인스타, 바튜매, 파쏘, 블로그에 올립니다</b></li>
 <li><s>네고 전화와 노쇼 상대</s><b>문의 전화는 저희가 받습니다</b></li>
 <li><s>계약서도 알아서 준비</s><b>계약은 매장에서 끝냅니다</b></li></ul></div></section>
 <section class="deed" id="promise" data-s="10 계약서 안내"><div class="w"><h2>말로만 하지 않고<br>계약서에 적습니다</h2><dl>
