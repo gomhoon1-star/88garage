@@ -9,7 +9,6 @@
 <link rel="preload" as="image" href="img/hero.webp" media="(min-width:761px)" fetchpriority="high">
 <link rel="preload" as="font" type="font/woff2" href="font/kr900.woff2" crossorigin>
 <style>
-@font-face{font-family:'BH';font-display:swap;src:url(font/bh.woff2) format('woff2')}
 @font-face{font-family:'Noto Sans KR';font-weight:400;font-display:swap;src:url(font/kr400.woff2) format('woff2')}
 @font-face{font-family:'Noto Sans KR';font-weight:700;font-display:swap;src:url(font/kr700.woff2) format('woff2')}
 @font-face{font-family:'Noto Sans KR';font-weight:900;font-display:swap;src:url(font/kr900.woff2) format('woff2')}
@@ -90,52 +89,44 @@ h1{font-weight:900;font-size:clamp(36px,5vw,58px);line-height:1.22;letter-spacin
 <h1>1월에 맡기면<br>언제 팔려도 수수료<span class="five">5%</span></h1>
 <p>300만원짜리도, 1,000만원짜리도 똑같습니다. 2월에 팔려도, 4월에 팔려도 5% 그대로. 맡긴 날 기준으로 계약서에 적어드립니다.</p></div>
 <div id="call"><h2>내 바이크,<br>얼마에 팔 수 있을까요?</h2>
-<p class="say">전화로 <b>모델명</b>, <b>연식</b>, <b>주행거리</b>, <b>희망 판매가</b>만 알려주세요.</p>
-<a class="tel" href="tel:050713178315">0507-1317-8315</a>
-<p class="note">대구 지역은 무료 픽업이 가능합니다. 타 지역은 추가 비용이 발생할 수 있으며, 전화 상담 시 안내해 드립니다.</p></div>
+<p>전화로 아래 네 가지만 알려주세요.</p>
+<ul><li>모델명</li><li>연식</li><li>주행거리</li><li>희망 판매가</li></ul>
+<a class="b big" href="tel:050713178315"><span>전화 상담</span><strong>0507-1317-8315</strong></a>
+<p class="note"><b>대구 지역은 무료 픽업이 가능합니다.</b><br>타 지역은 추가 비용이 발생할 수 있으며, 전화 상담 시 안내해 드립니다.</p></div>
+</div></section>
+
+<style>
+.strip{background:var(--o);color:#fff}.strip .w{padding-block:34px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.strip .w{column-gap:32px}
+.strip span{display:block;font-weight:700;font-size:18px}.strip b{display:block;font-weight:900;font-size:clamp(44px,5vw,62px);line-height:1.15;letter-spacing:-.03em}.strip small{display:block;font-size:16px}
+@media(max-width:760px){.strip .w{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 24px;padding-block:30px}}
+.calc{display:flex;flex-wrap:wrap;gap:36px 72px;align-items:center}.calc>div:first-child{flex:1 1 320px}
+.box{flex:1 1 440px;background:#fff;border-radius:12px;padding:30px 26px;display:flex;flex-direction:column;gap:20px}
+.r{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px}
+.box label{font-weight:700}.box output{font-weight:900;font-size:32px;line-height:1.2}
+.box input{width:100%;height:44px;margin:6px 0 0;accent-color:var(--o)}
+.bar{height:16px;margin-top:6px;border-radius:3px;background:#A5ADB6}.bar.avg{background:#8E97A1}.bar.f{width:50%;background:var(--o)}
+.sum{border-top:2px solid var(--k);padding-top:16px;font-weight:700}.sum strong{white-space:nowrap;font-size:clamp(27px,3vw,36px);font-weight:900;line-height:1.2;color:var(--d)}
+.box small{font-size:14px;color:#525B65}
+</style>
+<section class="strip" data-s="2 혜택 요약"><div class="w"><div><span>판매 수수료</span><b>5%</b><small>모든 차종 똑같이</small></div><div><span>세차비</span><b>0원</b><small>씻고 나서 촬영</small></div><div><span>픽업비</span><b>0원</b><small>대구 지역 기준</small></div><div><span>계약 조건</span><b>고정</b><small>언제 팔려도 5% 그대로</small></div></div></section>
+<section class="gray" data-s="3 수수료 계산기"><div class="w calc">
+<div><h2>내 바이크가 팔리면<br><em>얼마가 남을까요?</em></h2><p class="sub">손잡이를 움직여 예상 판매가를 맞춰보세요. 위탁 수수료 10%와 비교해 드립니다.</p></div>
+<div class="box"><div><div class="r"><label for="price">예상 판매가</label><output id="p" for="price">500만원</output></div><input id="price" type="range" min="100" max="2000" step="50" value="500"></div>
+<div><div class="r"><span>위탁 수수료 <b>10%</b></span><strong id="ten">50만원</strong></div><div class="bar avg"></div></div>
+<div><div class="r"><span>88개러지 수수료 <b>5%</b></span><strong id="five">25만원</strong></div><div class="bar f"></div></div>
+<div class="r sum"><span>88개러지 맡기면?</span><strong id="gain">25만원 이득</strong></div><small>위탁 수수료를 10%로 잡고 수수료만 비교한 금액입니다. 위탁 수수료는 보통 8~10%이며 업체마다 다를 수 있습니다. 보관료는 월 8만원(부가세 포함)이 별도이며, 한 달이 안 되면 날짜로 나눠 계산합니다.</small></div>
 </div></section>
 <style>.end h2{color:#fff}
 ol{list-style:none;margin:0;padding:0}ol b{display:block}figure{margin:0}figure img{display:block;width:100%;height:auto;object-fit:cover}figcaption{margin-top:10px}
 footer{background:var(--k);color:#D5D9DE;font-size:15px}footer .w{padding-block:44px}footer a{color:#fff}footer dl{display:flex;flex-wrap:wrap;gap:4px 24px;margin:14px 0}footer dl div{display:flex;gap:8px}footer dt{color:#A9AFB6}footer dd{margin:0;color:#fff}footer p{border-top:1px solid #343A41;padding-top:14px;color:#A9AFB6}@media(max-width:600px){footer dl{flex-direction:column}footer dt{flex:0 0 104px}}
 </style>
 <style>
-h1,h2{font-family:'BH','Noto Sans KR',sans-serif;font-weight:400;letter-spacing:-.01em;line-height:1.2}
-h2{font-size:clamp(38px,5vw,60px)}h1{font-size:clamp(40px,5.4vw,66px)}
-.w{padding-block:clamp(76px,8vw,112px)}
+.n h2{font-weight:900;letter-spacing:-.035em;line-height:1.28;font-size:clamp(34px,4.6vw,52px)}
+.n .w{padding-block:clamp(76px,8vw,112px)}
 .panel{background:var(--o) repeating-linear-gradient(90deg,rgba(0,0,0,.20) 0,rgba(0,0,0,0) 12px,rgba(255,255,255,.07) 26px,rgba(0,0,0,0) 34px,rgba(0,0,0,.20) 48px);color:#fff}
 .btn{display:inline-flex;align-items:center;min-height:56px;padding:0 24px;background:var(--k);color:#fff;font-weight:700;font-size:18px;text-decoration:none;white-space:nowrap}
 figure img{border-radius:0}
-/* 첫 화면 상담 안내 */
-#call{background:none;color:#fff;padding:0;border-radius:0;gap:0;max-width:460px}
-#call h2{font-size:clamp(30px,3.2vw,38px)}#call p{color:#D5D9DE}
-#call .say{margin-top:14px;font-size:19px;line-height:1.75;color:#fff}#call .say b{white-space:nowrap;box-shadow:inset 0 -.5em rgba(215,20,26,.85)}
-#call .tel{display:block;margin:26px 0 4px;color:#fff;text-decoration:none;font-family:'BH';font-size:clamp(32px,10.2vw,42px);line-height:1.1;white-space:nowrap}
-#call .note{border:0;padding:12px 0 0;font-size:16px}
-/* 요금 간판 */
-.board{background:var(--o);color:#fff}.board .w{padding-block:52px 56px}.board dl{margin:0;display:grid;gap:26px 72px}
-.board dl div{display:grid;grid-template-columns:1fr auto;align-items:end;column-gap:16px}
-.board dt{font-weight:700;font-size:20px;line-height:1.35}.board dt small{display:block;font-weight:400;font-size:15px;line-height:1.5}
-.board dd{margin:0;font-family:'BH';font-size:clamp(46px,13.5vw,62px);line-height:1;white-space:nowrap}
-.board div.sm dd{font-size:clamp(30px,8.6vw,38px)}
-@media(min-width:761px){.board dl{grid-template-columns:1fr 1fr}}
-/* 계산기 */
-.calc2{padding-block:clamp(76px,8vw,112px) 84px;overflow:hidden}
-.calc2 .in{max-width:1168px;margin:0 auto;padding:0 24px}
-.calc2 .q{margin-top:34px}.calc2 .q label{display:block;font-weight:700;color:var(--t)}
-.calc2 .q output{display:block;font-family:'BH';font-size:clamp(56px,17vw,112px);line-height:1.1;letter-spacing:-.02em;white-space:nowrap}
-.ctl{display:flex;align-items:center;gap:8px;margin:14px -8px 0}
-.ctl button{flex:none;width:44px;height:48px;border:0;background:none;color:var(--k);font:900 32px/1 'Noto Sans KR',sans-serif;cursor:pointer;touch-action:manipulation}
-.ctl input{-webkit-appearance:none;appearance:none;flex:1;height:48px;margin:0;background:none;cursor:pointer;touch-action:pan-y}
-.ctl input::-webkit-slider-runnable-track{height:6px;background:linear-gradient(90deg,var(--k) var(--v,21%),#CBD0D5 var(--v,21%))}
-.ctl input::-moz-range-track{height:6px;background:linear-gradient(90deg,var(--k) var(--v,21%),#CBD0D5 var(--v,21%))}
-.ctl input::-webkit-slider-thumb{-webkit-appearance:none;width:58px;height:34px;margin-top:-14px;border:0;border-radius:5px;background:repeating-linear-gradient(90deg,#141416 0 4px,#4a4a50 4px 6px)}
-.ctl input::-moz-range-thumb{width:58px;height:34px;border:0;border-radius:5px;background:repeating-linear-gradient(90deg,#141416 0 4px,#4a4a50 4px 6px)}
-.fee{margin-top:32px}.fee>div{display:flex;align-items:center;min-height:92px}
-.fee p{display:flex;flex-direction:column;justify-content:center;align-self:stretch;padding:0 16px 0 max(24px,calc((100vw - 1120px)/2));font-size:16px;line-height:1.4;font-weight:700}
-.fee strong{font-family:'BH';font-weight:400;font-size:clamp(28px,7.6vw,42px);line-height:1.15;white-space:nowrap}
-.fee .a p{width:100%;background:#C9CED3}.fee .z p{width:50%;background:var(--o);color:#fff;white-space:nowrap}
-.fee .z>span{padding-left:16px;font-weight:700;font-size:16px;line-height:1.3;color:var(--d)}.fee .z>span strong{display:block}
-.calc2 small{display:block;margin-top:22px;font-size:14px;line-height:1.65;color:#525B65;max-width:44em}
 /* 세차 */
 .wash{background:var(--k);color:#fff}.wash .txt{padding:34px 24px 72px}.wash p{margin-top:14px;color:#D5D9DE;max-width:32em}
 @media(min-width:761px){.wash{display:grid;grid-template-columns:1fr 1fr;align-items:center}.wash .txt{padding:48px 64px}.wash img{aspect-ratio:1;max-height:720px}}
@@ -150,7 +141,7 @@ figure img{border-radius:0}
 .now{background:#fff;padding-bottom:clamp(76px,8vw,112px)}.now .hd,.now .ft{max-width:1168px;margin:0 auto;padding:0 24px}
 .row{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:28px 24px 0;scroll-padding-left:24px;scrollbar-width:none}.row::-webkit-scrollbar{display:none}
 .row figure{flex:0 0 74%;scroll-snap-align:start}.row img{aspect-ratio:4/5}
-.row figcaption{font-family:'BH';font-weight:400;font-size:24px;line-height:1.2;margin-top:12px}
+.row figcaption{font-weight:900;letter-spacing:-.03em;font-size:24px;line-height:1.2;margin-top:12px}
 .now .ft{padding-top:26px}.now .ft a{color:var(--k);font-weight:700;white-space:nowrap}
 @media(min-width:761px){.row{max-width:1168px;margin:auto}.row figure{flex:1 1 0}}
 /* 매장 */
@@ -164,7 +155,7 @@ figure img{border-radius:0}
 /* 달력 */
 .cal .w{display:grid;gap:36px 80px;align-items:center}.cal .sub{color:var(--t)}
 .cal table{width:100%;max-width:460px;border:0;table-layout:fixed;border-collapse:collapse;text-align:center;font-variant-numeric:tabular-nums}
-.cal caption{text-align:left;font-family:'BH';font-size:30px;padding-bottom:10px}
+.cal caption{text-align:left;font-weight:900;letter-spacing:-.03em;font-size:30px;padding-bottom:10px}
 .cal th,.cal td,.cal th:first-child,.cal td:last-child{width:auto;padding:0;border:0;height:46px;background:none;font-size:14px;font-weight:400;color:#525B65}
 .cal td,.cal td:last-child,.cal td:nth-child(2){font-size:20px;font-weight:700;color:var(--k);height:50px}.cal td:first-child{color:var(--d)}.cal td.hol{color:var(--d)}
 .cal td.last{position:relative}.cal td svg{position:absolute;left:50%;top:50%;width:62px;height:56px;transform:translate(-50%,-50%);overflow:visible}
@@ -183,7 +174,7 @@ figure img{border-radius:0}
 /* 진행 과정 */
 .how{background:var(--k);color:#fff}.how ol{display:block;margin-top:36px;counter-reset:n}
 .how li{counter-increment:n;display:grid;grid-template-columns:44px 1fr;padding:0 0 30px}.how li:last-child{padding:0}
-.how li::before{content:counter(n);font-family:'BH';font-size:34px;line-height:1.05;color:#fff}
+.how li::before{content:counter(n);font-weight:900;letter-spacing:-.03em;font-size:34px;line-height:1.05;color:#fff}
 .how b{font-size:21px;margin:0;line-height:1.5}.how p{color:#D5D9DE;max-width:32em}
 @media(min-width:761px){.how .w{display:grid;grid-template-columns:5fr 6fr;gap:72px}.how ol{margin:0}}
 /* 질문 */
@@ -194,20 +185,10 @@ figure img{border-radius:0}
 /* 오시는 길, 끝 */
 .come{background:var(--g)}.come img{aspect-ratio:16/10}.come .txt{max-width:1168px;margin:0 auto;padding:36px 24px 76px}.come .txt p{margin-top:14px;max-width:34em}.come .txt a{color:var(--k);font-weight:700}
 @media(min-width:761px){.come{display:grid;grid-template-columns:3fr 2fr;align-items:center}.come img{aspect-ratio:auto;height:480px}.come .txt{padding:48px}}
-.last .w{padding-block:72px}.last h2{font-size:clamp(34px,9.7vw,64px);white-space:nowrap}.last .btn{margin-top:30px}
-@media(max-width:760px){.last .w{padding-block:64px}}
+.n .last .w{padding-block:72px}.n .last h2{font-size:clamp(32px,10vw,60px);white-space:nowrap}.last .btn{margin-top:30px}
+@media(max-width:760px){.n .last .w{padding-block:64px}}
 </style>
-<section class="board" data-s="2 혜택 요약"><div class="w"><dl>
-<div><dt>판매 수수료<small>전 차종, 언제 팔려도 그대로</small></dt><dd>5%</dd></div>
-<div><dt>세차<small>씻고 나서 촬영합니다</small></dt><dd>0원</dd></div>
-<div><dt>대구 픽업<small>타 지역은 전화로 안내</small></dt><dd>0원</dd></div>
-<div class="sm"><dt>보관료<small>부가세 포함, 맡긴 날짜만큼</small></dt><dd>월 8만원</dd></div>
-</dl></div></section>
-<section class="calc2" data-s="3 수수료 계산기"><div class="in"><h2>내 바이크가 팔리면<br>얼마가 남을까요?</h2><div class="q"><label for="price">예상 판매가</label><output id="p" for="price">500만원</output></div>
-<div class="ctl"><button type="button" data-d="-50" aria-label="50만원 내리기">−</button><input id="price" type="range" min="100" max="2000" step="50" value="500" aria-label="예상 판매가"><button type="button" data-d="50" aria-label="50만원 올리기">+</button></div></div>
-<div class="fee"><div class="a"><p>위탁 수수료 10%<strong id="ten">50만원</strong></p></div><div class="z"><p>88개러지 5%<strong id="five">25만원</strong></p><span>내 손에 더<strong id="gain">25만원</strong></span></div></div>
-<div class="in"><small>위탁 수수료를 10%로 잡고 수수료만 비교한 금액입니다. 위탁 수수료는 보통 8~10%이며 업체마다 다를 수 있습니다. 보관료는 월 8만원(부가세 포함)이 별도이며, 한 달이 안 되면 날짜로 나눠 계산합니다.</small></div></section>
-<section class="wash" data-s="8 무료 세차"><figure><img src="img/wash.webp" srcset="img/wash-s.webp 480w, img/wash.webp 1080w" sizes="100vw" width="1080" height="1259" loading="lazy" decoding="async" alt="88모토 디테일링 간판이 달린 세차 부스, 바닥과 벽이 체크무늬 금속판으로 되어 있다"></figure><div class="txt"><h2>무료 세차로<br>첫인상부터 바꿉니다</h2><p>중고 바이크는 첫 사진에서 갈립니다. 먼지와 때를 씻어낸 깨끗한 모습으로 촬영합니다.</p></div></section>
+<div class="n"><section class="wash" data-s="8 무료 세차"><figure><img src="img/wash2.webp" srcset="img/wash2-s.webp 480w, img/wash2.webp 1080w" sizes="100vw" width="1080" height="1260" loading="lazy" decoding="async" alt="88모토 디테일링 간판이 달린 세차 부스, 바닥과 벽이 체크무늬 금속판으로 되어 있다"></figure><div class="txt"><h2>무료 세차로<br>첫인상부터 바꿉니다</h2><p>중고 바이크는 첫 사진에서 갈립니다. 먼지와 때를 씻어낸 깨끗한 모습으로 촬영합니다.</p></div></section>
 <section class="sold2" data-s="4 판매 사례"><div class="g"><figure><img src="img/sold1.webp" srcset="img/sold1-s.webp 480w, img/sold1.webp 1200w" sizes="100vw" width="1200" height="800" loading="lazy" decoding="async" alt="88개러지 앞에 세워둔 BMW R1300GS 옆모습"></figure><figure><img src="img/sold2.webp" srcset="img/sold2-s.webp 480w, img/sold2.webp 560w" sizes="50vw" width="560" height="466" loading="lazy" decoding="async" alt="BMW R1300GS 오른쪽 앞 대각선 모습"></figure><figure><img src="img/sold4.webp" srcset="img/sold4-s.webp 480w, img/sold4.webp 560w" sizes="50vw" width="560" height="474" loading="lazy" decoding="async" alt="전조등과 방향지시등을 켠 BMW R1300GS 정면"></figure><figure><img src="img/sold3.webp" srcset="img/sold3-s.webp 480w, img/sold3.webp 560w" sizes="50vw" width="560" height="495" loading="lazy" decoding="async" alt="BMW R1300GS 왼쪽 앞 대각선 모습"></figure></div>
 <div class="txt"><h2>이렇게 찍어서<br>이렇게 팔았습니다</h2><p>88개러지에서 판매가 끝난 BMW R1300GS입니다. 앞, 옆, 대각선까지 구매자가 보고 싶어 하는 각도로 찍어 올립니다.</p></div></section>
 <section class="now" data-s="5 판매 중 차량"><div class="hd"><h2>지금 새 주인을<br>기다리는 바이크</h2></div>
@@ -231,7 +212,7 @@ figure img{border-radius:0}
 <section class="ask" data-s="12 자주 묻는 질문"><div class="w"><h2>맡기기 전에<br>자주 묻는 질문</h2><div><details open><summary>2월에 팔리면 수수료가 오르나요?</summary><p>아닙니다. 1월 1일부터 31일 사이에 맡기신 차량은 언제 팔려도 5%입니다.</p></details><details><summary>수수료 말고 드는 비용이 있나요?</summary><p>보관료가 한 달에 8만원(부가세 포함) 있습니다. 한 달을 못 채우면 실제 맡긴 날짜만큼만 계산합니다. 정비처럼 비용이 드는 작업은 금액을 먼저 알려드리고, 승인하신 것만 진행합니다.</p></details><details><summary>안 팔리면 어떻게 되나요?</summary><p>판매 수수료는 없습니다. 매매계약 전이라면 언제든 문자나 서면으로 위탁을 끝낼 수 있고, 그날까지의 보관료와 미리 승인하신 비용만 정산합니다.</p></details><details><summary>할부가 남았거나 사고 이력이 있어도 되나요?</summary><p>먼저 전화로 알려주세요. 할부, 압류, 담보, 리스와 사고, 침수, 수리 이력은 입고할 때 확인서에 적고 구매자에게도 그대로 알립니다.</p></details><details><summary>사진에 번호판이 나오나요?</summary><p>번호판과 개인 식별 내용은 가리고 올립니다. 위탁이 끝나면 광고도 내립니다.</p></details><details><summary>바로 현금이 필요한데 위탁이 맞나요?</summary><p>급하시면 매입이 더 맞을 수 있습니다. 위탁은 구매자가 나타날 때까지 시간이 걸립니다.</p></details><details><summary>대구가 아니어도 픽업되나요?</summary><p>전화로 지역을 알려주세요. 대구는 무료이고, 타 지역은 추가 비용이 발생할 수 있어 상담할 때 안내해 드립니다. 매장으로 직접 가져오셔도 됩니다.</p></details></div></div></section>
 <section class="come" data-s="13 오시는 길"><figure><img src="img/building.webp" srcset="img/building-s.webp 480w, img/building.webp 1000w" sizes="100vw" width="1000" height="562" loading="lazy" decoding="async" alt="88 MOTO 건물과 그 왼쪽에 붙은 88 GARAGE 건물 외관"></figure><div class="txt"><h2>오토바이도,<br>용품도 한곳에서</h2><p>바이크는 88개러지에 맡기고, 헬멧과 재킷, 장갑 같은 오토바이 용품은 88모토에서 둘러보세요.</p><p>대구 서구 서대구로63길 19-1<br><a href="https://map.naver.com/p/search/%EB%8C%80%EA%B5%AC%20%EC%84%9C%EA%B5%AC%20%EC%84%9C%EB%8C%80%EA%B5%AC%EB%A1%9C63%EA%B8%B8%2019-1">네이버 지도로 보기</a></p></div></section>
 <section class="end panel last" data-s="14 마지막 안내"><div class="w"><div><h2>5%로 맡기는 건<br>1월 31일까지입니다</h2><a class="btn" href="tel:050713178315">전화 상담 0507-1317-8315</a></div></div></section>
-</main>
+</div></main>
 <footer><div class="w"><div class="logo"><i>88</i> GARAGE</div>
 <dl class="i"><div><dt>상호</dt><dd>(주)팔팔모토컴퍼니</dd></div><div><dt>대표자</dt><dd>황지훈</dd></div><div><dt>사업자등록번호</dt><dd>684-88-02385</dd></div><div><dt>주소</dt><dd>대구 서구 서대구로63길 19-1</dd></div><div><dt>전화</dt><dd><a href="tel:050713178315">0507-1317-8315</a></dd></div><div><dt>이메일</dt><dd><a href="mailto:88_moto@naver.com">88_moto@naver.com</a></dd></div><div><dt>영업시간</dt><dd>09:00~18:00</dd></div><div><dt>블로그</dt><dd><a href="https://blog.naver.com/berik00">네이버 블로그</a></dd></div></dl>
 <p class="p">2027년 1월 1일 ~ 1월 31일 접수 차량에 한함. 보관료 월 8만원(부가세 포함) 별도. 대구 지역 픽업 무료, 타 지역은 추가 비용 발생 가능.<br>방문 통계 확인을 위해 쿠키와 구글 애널리틱스를 사용할 수 있습니다.</p></div></footer>
@@ -260,8 +241,7 @@ document.addEventListener('visibilitychange',()=>{const k=last+max+called;if(doc
 
 // 버튼과 계산기
 document.querySelectorAll('a[href^="tel:"]').forEach(a=>a.addEventListener('click',()=>{called=true;track('phone_click',{section_name:a.dataset.b||a.closest('[data-s]')?.dataset.s||(a.closest('footer')?'맨 아래 번호':'상단 버튼')})}));
-const calc=()=>{const v=+$('price').value;$('p').textContent=n(v);$('ten').textContent=n(v/10);$('five').textContent=n(v/20);$('gain').textContent=n(v/20);const x=(v-100)/1900;$('price').style.setProperty('--v',x*100+'%')};
-document.querySelectorAll('.ctl button').forEach(b=>b.addEventListener('click',()=>{const e=$('price');e.value=+e.value+ +b.dataset.d;calc();track('calculator_use',{price:+e.value})}));
+const calc=()=>{const v=+$('price').value;$('p').textContent=n(v);$('ten').textContent=n(v/10);$('five').textContent=n(v/20);$('gain').textContent=n(v/20)+' 이득'};
 $('price').addEventListener('input',calc);$('price').addEventListener('change',()=>track('calculator_use',{price:+$('price').value}));calc();
 }
 </script>
