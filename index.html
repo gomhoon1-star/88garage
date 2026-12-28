@@ -49,14 +49,16 @@ section.top .five{background:linear-gradient(100deg,#FF2A30 28%,#FF5650 43%,#FFD
 @media(max-width:760px){section.top::before{background:#141416}section.top .hero{padding-top:40px}section.top::after{inset:-10% -40%;background:radial-gradient(46% 20% at 40% 46%,rgba(225,22,32,.46),transparent 70%),radial-gradient(40% 14% at 66% 26%,rgba(255,84,48,.24),transparent 70%)}.hero::before{width:46%;bottom:auto;height:560px;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}}
 @media(prefers-reduced-motion:no-preference){
 section.top::before{animation:hz 14s ease-in-out infinite alternate}
-section.top::after{animation:hg 9s ease-in-out infinite alternate}
-.hero::before{animation:hs 7s ease-in-out 1s infinite}
-section.top .five{animation:hf 5s ease-in-out .9s infinite}
+section.top::after{animation:hg 6s ease-in-out -1.5s infinite alternate}
+.hero::before{animation:hs 6s ease-out infinite}
+section.top .five{animation:hf 4.5s ease-in-out infinite}
 .when,.top h1,.hero>div:first-child p{animation:hu .7s cubic-bezier(.2,.8,.2,1) both}.hero>div:first-child p{animation-delay:.08s}}
+@media(max-width:760px){body.body,html body{padding-bottom:0}footer .w.w{padding-block:26px calc(112px + env(safe-area-inset-bottom))}section.end .w{padding-block:48px}section.end .b{padding:0 22px;font-size:18px;white-space:nowrap}}
+@media(max-width:600px){footer dl.i{display:block;margin:10px 0 12px;font-size:13px;line-height:1.75}footer dl.i div{display:inline-block;white-space:nowrap}footer dl.i div:not(:last-child)::after{content:"|";margin:0 7px;color:#4B4F55}footer dl.i dt,footer dl.i dd{display:inline}footer dl.i dt{margin-right:5px}footer p.p{font-size:12px;line-height:1.6;padding-top:12px}}
 @keyframes hz{to{transform:scale(1.09)}}
 @keyframes hg{from{transform:translate3d(-7%,4%,0) scale(1)}to{transform:translate3d(9%,-5%,0) scale(1.18)}}
-@keyframes hs{0%{transform:translateX(-160%) skewX(-18deg)}38%,100%{transform:translateX(560%) skewX(-18deg)}}
-@keyframes hf{0%,15%{background-position:100% 0}65%,100%{background-position:0 0}}
+@keyframes hs{0%{transform:translateX(-90%) skewX(-18deg)}32%,100%{transform:translateX(560%) skewX(-18deg)}}
+@keyframes hf{0%{background-position:72% 0}45%,100%{background-position:0 0}}
 @keyframes hu{from{transform:translateY(22px)}to{transform:none}}
 </style>
 </head>
@@ -190,8 +192,8 @@ footer{background:var(--k);color:#D5D9DE;font-size:15px}footer .w{padding-block:
 <section class="end" data-s="14 마지막 안내"><div class="w"><h2>5%로 맡기는 건<br>1월 31일까지입니다</h2><a class="b k" href="tel:050713178315">전화 상담 0507-1317-8315</a></div></section>
 </main>
 <footer><div class="w"><div class="logo"><i>88</i> GARAGE</div>
-<dl><div><dt>상호</dt><dd>(주)팔팔모토컴퍼니</dd></div><div><dt>대표자</dt><dd>황지훈</dd></div><div><dt>사업자등록번호</dt><dd>684-88-02385</dd></div><div><dt>주소</dt><dd>대구 서구 서대구로63길 19-1</dd></div><div><dt>전화</dt><dd><a href="tel:050713178315">0507-1317-8315</a></dd></div><div><dt>이메일</dt><dd><a href="mailto:88_moto@naver.com">88_moto@naver.com</a></dd></div><div><dt>영업시간</dt><dd>09:00~18:00</dd></div><div><dt>블로그</dt><dd><a href="https://blog.naver.com/berik00">네이버 블로그</a></dd></div></dl>
-<p>2027년 1월 1일 ~ 1월 31일 접수 차량에 한함. 보관료 월 8만원(부가세 포함) 별도. 대구 지역 픽업 무료, 타 지역은 추가 비용 발생 가능.<br>방문 통계 확인을 위해 쿠키와 구글 애널리틱스를 사용할 수 있습니다.</p></div></footer>
+<dl class="i"><div><dt>상호</dt><dd>(주)팔팔모토컴퍼니</dd></div><div><dt>대표자</dt><dd>황지훈</dd></div><div><dt>사업자등록번호</dt><dd>684-88-02385</dd></div><div><dt>주소</dt><dd>대구 서구 서대구로63길 19-1</dd></div><div><dt>전화</dt><dd><a href="tel:050713178315">0507-1317-8315</a></dd></div><div><dt>이메일</dt><dd><a href="mailto:88_moto@naver.com">88_moto@naver.com</a></dd></div><div><dt>영업시간</dt><dd>09:00~18:00</dd></div><div><dt>블로그</dt><dd><a href="https://blog.naver.com/berik00">네이버 블로그</a></dd></div></dl>
+<p class="p">2027년 1월 1일 ~ 1월 31일 접수 차량에 한함. 보관료 월 8만원(부가세 포함) 별도. 대구 지역 픽업 무료, 타 지역은 추가 비용 발생 가능.<br>방문 통계 확인을 위해 쿠키와 구글 애널리틱스를 사용할 수 있습니다.</p></div></footer>
 <a class="callbar" data-b="하단 고정 버튼" href="tel:050713178315" aria-label="지금 바로 문의하기, 전화 0507-1317-8315"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></i><span><small>전화 상담 09:00~18:00</small><strong>지금 바로 문의하기</strong></span><svg class="go" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
 <script>
 // ===== 아래 한 줄만 채우면 됩니다 =====
