@@ -100,6 +100,7 @@ h1{font-weight:900;font-size:clamp(36px,5vw,58px);line-height:1.22;letter-spacin
 <style>
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px 24px}
 .cols>div{border-top:6px solid var(--o);padding-top:16px}.cols>div:nth-child(2){border-color:#EE9A9C}.cols>div:nth-child(3){border-color:var(--k)}
+@media(max-width:760px){.cols{display:block;background:#F1F2F4;border-radius:18px;padding:8px 20px}.cols>div,.cols>div:nth-child(n){border:0;padding:13px 0;display:grid;grid-template-columns:92px 1fr;column-gap:12px;align-items:baseline}.cols>div p{grid-column:2;font-size:15px}.cols>div b{font-size:20px;color:var(--o);letter-spacing:-.03em}.cols>div:nth-child(2) b{color:#7A828B}.cols>div strong{margin:0 0 4px}}
 .cols b{display:block;font-weight:900;font-size:26px}.cols strong{display:block;font-size:19px;margin:2px 0 6px}.cols p{color:var(--t)}
 .why{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
 .why div{background:#fff;border-radius:12px;padding:32px 28px}.why h3{font-weight:900;font-size:25px;line-height:1.4;letter-spacing:-.02em;margin-bottom:8px}.why p{color:var(--t)}
