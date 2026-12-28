@@ -83,10 +83,10 @@ h1{font-weight:900;font-size:clamp(36px,5vw,58px);line-height:1.22;letter-spacin
 #call .note{border-top:1px solid #CDD3D9;padding-top:16px;font-size:16px}#call .note b{color:var(--d)}
 </style>
 <style>
-.ev{position:sticky;top:0;z-index:8;display:flex;align-items:center;justify-content:center;gap:9px;height:46px;padding:0 12px;background:#D7141A;color:#fff;font-weight:900;font-size:clamp(17px,5.1vw,21px);letter-spacing:-.03em;white-space:nowrap;box-shadow:0 2px 12px rgba(0,0,0,.35)}
+.ev{position:sticky;top:0;z-index:8;display:flex;align-items:center;justify-content:center;gap:9px;height:46px;padding:0 12px;background:#000;border-bottom:2px solid #D7141A;color:#fff;font-weight:900;font-size:clamp(17px,5.1vw,21px);letter-spacing:-.03em;white-space:nowrap;box-shadow:0 2px 12px rgba(0,0,0,.35)}
 .ev b{font-weight:900;color:#FFD23F}
 .ev{overflow:hidden}.ev>*{position:relative;z-index:1}
-.ev::before{content:"";position:absolute;top:-20%;bottom:-20%;left:0;width:90px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.75),transparent);transform:translateX(-140px) skewX(-20deg)}
+.ev::before{content:"";position:absolute;top:-20%;bottom:-20%;left:0;width:90px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.5),transparent);transform:translateX(-140px) skewX(-20deg)}
 @media(prefers-reduced-motion:no-preference){.ev::before{animation:evs 4s ease-in-out infinite}.ev b{animation:evg 4s ease-in-out infinite}}
 @keyframes evs{0%{transform:translateX(-140px) skewX(-20deg)}25%,100%{transform:translateX(calc(100vw + 60px)) skewX(-20deg)}}
 @keyframes evg{0%,25%,100%{color:#FFD23F;text-shadow:0 0 0 rgba(255,225,110,0)}12%{color:#FFF3B8;text-shadow:0 0 12px rgba(255,225,110,.95)}}
