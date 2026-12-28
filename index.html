@@ -40,6 +40,25 @@ h2 em{font-style:normal;color:var(--d)}
 @media(prefers-reduced-motion:reduce){.callbar strong{animation:none}}
 body{padding-bottom:calc(108px + env(safe-area-inset-bottom))}}
 </style>
+<style>
+.top{overflow:hidden}
+section.top::before{transform-origin:62% 45%}
+section.top::after{content:"";position:absolute;inset:-25%;z-index:-1;pointer-events:none;mix-blend-mode:screen;background:radial-gradient(38% 34% at 26% 58%,rgba(225,22,32,.50),transparent 70%),radial-gradient(30% 30% at 74% 30%,rgba(255,84,48,.26),transparent 70%)}
+.hero::before{content:"";position:absolute;z-index:-1;pointer-events:none;top:-20%;bottom:-20%;left:0;width:26%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.17),transparent);transform:translateX(-160%) skewX(-18deg)}
+section.top .five{background:linear-gradient(100deg,#FF2A30 28%,#FF5650 43%,#FFD0CC 50%,#FF5650 57%,#FF2A30 72%) 100% 0/300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+@media(max-width:760px){section.top::before{transform-origin:50% 80px;background:linear-gradient(rgba(12,12,14,0) 60px,rgba(12,12,14,.35) 120px,#141416 186px),url(img/sign.webp) center -24px/max(100%,390px) auto no-repeat,#141416}section.top .hero{padding-top:178px}section.top::after{inset:-10% -40%;background:radial-gradient(46% 20% at 40% 46%,rgba(225,22,32,.46),transparent 70%),radial-gradient(40% 14% at 66% 26%,rgba(255,84,48,.24),transparent 70%)}.hero::before{width:46%;bottom:auto;height:560px;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}}
+@media(prefers-reduced-motion:no-preference){
+section.top::before{animation:hz 14s ease-in-out infinite alternate}
+section.top::after{animation:hg 9s ease-in-out infinite alternate}
+.hero::before{animation:hs 7s ease-in-out 1s infinite}
+section.top .five{animation:hf 5s ease-in-out .9s infinite}
+.when,.top h1,.hero>div:first-child p{animation:hu .7s cubic-bezier(.2,.8,.2,1) both}.hero>div:first-child p{animation-delay:.08s}}
+@keyframes hz{to{transform:scale(1.09)}}
+@keyframes hg{from{transform:translate3d(-7%,4%,0) scale(1)}to{transform:translate3d(9%,-5%,0) scale(1.18)}}
+@keyframes hs{0%{transform:translateX(-160%) skewX(-18deg)}38%,100%{transform:translateX(560%) skewX(-18deg)}}
+@keyframes hf{0%,15%{background-position:100% 0}65%,100%{background-position:0 0}}
+@keyframes hu{from{transform:translateY(22px)}to{transform:none}}
+</style>
 </head>
 <body>
 <style>
