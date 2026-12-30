@@ -61,7 +61,9 @@ section.top .five{animation:hf 4.5s ease-in-out infinite}
 @keyframes hf{0%{background-position:72% 0}45%,100%{background-position:0 0}}
 @keyframes hu{from{transform:translateY(22px)}to{transform:none}}
 </style>
-</head>
+<style>header>div .logo{font-size:19px}.menu{display:flex;gap:26px}.menu a{font-style:normal;line-height:1.4;display:flex;align-items:center;min-height:48px;color:#fff;font-weight:700;font-size:17px;white-space:nowrap;text-decoration:none}.menu a[aria-current]{box-shadow:inset 0 -3px #D7141A}.menu a:hover{color:#FFD23F}
+@media(max-width:760px){header>div .logo{left:20px!important;transform:translate(0,-50%)!important;font-size:18px}.menu{margin-left:auto;gap:16px}.menu a{font-size:16px}}
+@media(max-width:350px){header>div .logo{left:14px!important;font-size:16px}.menu{gap:11px}.menu a{font-size:15px}}</style></head>
 <body>
 <style>
 header{position:sticky;top:0;z-index:5;background:var(--k);color:#fff;border-bottom:1px solid #343A41}
@@ -86,7 +88,7 @@ h1{font-weight:900;font-size:clamp(36px,5vw,58px);line-height:1.22;letter-spacin
 @media(min-width:761px){.top h1 .five{font-size:clamp(160px,15vw,205px)}.top .hero{padding-block:44px}}
 .hero p.evt{color:#fff;font-weight:700;font-size:clamp(23px,6.6vw,28px);line-height:1.5;letter-spacing:-.03em;margin-top:6px}
 .evt b,.evt span{display:block}.evt b{font-weight:900;font-size:1.12em;color:#FFD23F;margin-bottom:8px}.evt i{font-style:normal;font-weight:900;box-shadow:inset 0 -.38em rgba(215,20,26,.9)}
-.ev{position:sticky;top:0;z-index:8;display:flex;align-items:center;justify-content:center;gap:9px;height:46px;padding:0 12px;background:#000;border-bottom:2px solid #D7141A;color:#fff;font-weight:900;font-size:clamp(17px,5.1vw,21px);letter-spacing:-.03em;white-space:nowrap;box-shadow:0 2px 12px rgba(0,0,0,.35)}
+.ev{position:sticky;top:0;z-index:8;display:flex;align-items:center;justify-content:center;gap:9px;height:62px;padding:0 10px;background:#000;border-bottom:2px solid #D7141A;color:#fff;font-weight:900;font-size:clamp(22px,7.3vw,32px);letter-spacing:-.03em;white-space:nowrap;box-shadow:0 2px 12px rgba(0,0,0,.35)}
 .ev b{font-weight:900;color:#FFD23F}
 .ev{overflow:hidden}.ev>*{position:relative;z-index:1}
 .ev::before{content:"";position:absolute;top:-20%;bottom:-20%;left:0;width:90px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.5),transparent);transform:translateX(-140px) skewX(-20deg)}
@@ -94,10 +96,10 @@ h1{font-weight:900;font-size:clamp(36px,5vw,58px);line-height:1.22;letter-spacin
 @keyframes evs{0%{transform:translateX(-140px) skewX(-20deg)}25%,100%{transform:translateX(calc(100vw + 60px)) skewX(-20deg)}}
 @keyframes evg{0%,25%,100%{color:#FFD23F;text-shadow:0 0 0 rgba(255,225,110,0)}12%{color:#FFF3B8;text-shadow:0 0 12px rgba(255,225,110,.95)}}
 @media(max-width:360px){#call .big strong{font-size:23px}}
-@media(min-width:761px){body{display:flex;flex-direction:column}main,footer{min-width:0}header{order:-2;top:0;z-index:9}.ev{order:-1;top:72px;border-bottom:0;border-top:2px solid #D7141A}html{scroll-padding-top:130px}}
+@media(min-width:761px){body{display:flex;flex-direction:column}main,footer{min-width:0}header{order:-2;top:0;z-index:9}.ev{order:-1;top:72px;height:76px;font-size:38px;gap:16px;border-bottom:0;border-top:2px solid #D7141A}html{scroll-padding-top:160px}}
 </style>
 <div class="ev" role="note"><b>1월 한정!</b><span>전차종 수수료 <b>5%</b></span></div>
-<header><div><span class="logo"><i>88</i> GARAGE</span><a class="b" href="tel:050713178315">전화 상담<span class="num">&nbsp;0507-1317-8315</span></a></div></header>
+<header><div><a class="logo" href="/" aria-label="88개러지 메인으로" style="text-decoration:none"><i>88</i> GARAGE</a><nav class="menu" aria-label="메뉴"><a href="/" aria-current="page">위탁 판매</a><a href="/bikes/">판매 상품</a></nav><a class="b" href="tel:050713178315">전화 상담<span class="num">&nbsp;0507-1317-8315</span></a></div></header>
 <main>
 <section class="dark top" data-s="1 첫 화면"><div class="w hero">
 <div><div class="when">오토바이 위탁판매 1월 이벤트</div>
@@ -219,9 +221,9 @@ figure img{border-radius:0}
 <section class="now" data-s="5 판매 중 차량"><div class="hd"><h2>판매 상품</h2></div>
 <div class="buy"><a href="/bikes/#street750"><img src="bikes/img/street750-cut.webp" width="960" height="680" loading="lazy" alt="할리데이비슨 스트리트 750 옆모습"><i>위탁</i><b>할리데이비슨 스트리트 750</b><strong>550만원</strong></a><a href="/bikes/#r3"><img src="bikes/img/r3-cut.webp" width="960" height="680" loading="lazy" alt="야마하 YZF-R3 옆모습"><i>위탁</i><b>야마하 YZF-R3</b><strong>445만원</strong></a><a href="/bikes/#pcx125"><img src="bikes/img/pcx125-cut.webp" width="960" height="680" loading="lazy" alt="탑박스를 단 혼다 PCX125 옆모습"><i>위탁</i><b>혼다 PCX125</b><strong>250만원</strong></a></div>
 <div class="ft"><a class="more" href="/bikes/">바이크 더보기</a></div></section>
-<section class="place" data-s="6 매장 사진"><figure class="lead"><img src="img/bikes.webp" srcset="img/bikes-s.webp 480w, img/bikes.webp 840w" sizes="100vw" width="840" height="560" loading="lazy" decoding="async" alt="실내에 한 줄로 세워둔 스쿠터와 스포츠 바이크, 클래식 바이크"><figcaption><h2>내 바이크가<br>머무는 곳입니다</h2></figcaption></figure>
+<section class="place" data-s="6 매장 사진"><figure class="lead"><img src="img/bikes.webp" srcset="img/bikes-s.webp 480w, img/bikes-m.webp 1000w, img/bikes.webp 1932w" sizes="100vw" width="840" height="560" loading="lazy" decoding="async" alt="실내에 한 줄로 세워둔 스쿠터와 스포츠 바이크, 클래식 바이크"><figcaption><h2>내 바이크가<br>머무는 곳입니다</h2></figcaption></figure>
 <div class="txt"><p class="hit"><b>비바람 없는 실내</b>에<br>세워둡니다</p><p class="go2">맡기기 전에 직접 와서 보셔도 됩니다.</p></div>
-<div class="duo"><figure><img src="img/front.webp" srcset="img/front-s.webp 480w, img/front.webp 840w" sizes="100vw" width="840" height="560" loading="lazy" decoding="async" alt="붉은 패널과 유리로 된 88개러지 정면과 불 켜진 간판"><figcaption>88개러지 <b>정면</b></figcaption></figure><figure><img src="img/workshop.webp" srcset="img/workshop-s.webp 480w, img/workshop.webp 840w" sizes="100vw" width="840" height="560" loading="lazy" decoding="async" alt="리프트 위에 올라간 바이크 두 대와 타이어, 공구함이 있는 정비 공간"><figcaption>88개러지 <b>정비 공간</b></figcaption></figure></div></section>
+<div class="duo"><figure><img src="img/front.webp" srcset="img/front-s.webp 480w, img/front-m.webp 1000w, img/front.webp 1400w" sizes="(min-width:761px) 50vw, 100vw" width="840" height="560" loading="lazy" decoding="async" alt="붉은 패널과 유리로 된 88개러지 정면과 불 켜진 간판"><figcaption>88개러지 <b>정면</b></figcaption></figure><figure><img src="img/workshop.webp" srcset="img/workshop-s.webp 480w, img/workshop-m.webp 1000w, img/workshop.webp 1400w" sizes="(min-width:761px) 50vw, 100vw" width="840" height="560" loading="lazy" decoding="async" alt="리프트 위에 올라간 바이크 두 대와 타이어, 공구함이 있는 정비 공간"><figcaption>88개러지 <b>정비 공간</b></figcaption></figure></div></section>
 <section class="cal" id="season" data-s="7 왜 1월인가"><div class="w"><div><h2>팔리는 날은 몰라도<br>맡기는 날은 고릅니다</h2><p class="sub">1월 31일까지 맡기시면 3월에 팔려도, 4월에 팔려도 5%입니다.<br><strong style="color:#c8141a;font-weight:700">2월 1일부터는 이 조건으로 계약할 수 없습니다.</strong></p></div>
 <table><caption>2027년 1월</caption><tr><th scope="col">일</th><th scope="col">월</th><th scope="col">화</th><th scope="col">수</th><th scope="col">목</th><th scope="col">금</th><th scope="col">토</th></tr><tr><td></td><td></td><td></td><td></td><td></td><td class="hol">1</td><td>2</td></tr><tr><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr><tr><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td></tr><tr><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td></tr><tr><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td></tr><tr><td class="last">31<svg viewBox="0 0 62 56" fill="none" stroke="#D7141A" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M45 7C31 1 9 6 5 25 2 43 19 53 35 51 51 49 60 37 56 23 53 11 39 5 24 9"/></svg></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table></div></section>
 <section class="swap" id="compare" data-s="9 비교표"><div class="w"><h2>사진도, 네고도, 계약도<br>이제 저희 일입니다</h2><ul>
