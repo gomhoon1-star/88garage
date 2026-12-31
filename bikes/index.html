@@ -129,7 +129,7 @@ mark{background:var(--y);padding:1px 8px}
 </main>
 
 <style>footer{background:var(--k);color:#b9bdc4;font-size:15px;padding-block:32px}footer p+p{margin-top:6px}@media(max-width:860px){footer.b{padding-bottom:120px}}</style>
-<footer><div class="in"><p>(주)팔팔모토컴퍼니 | 대표자 황지훈 | 사업자등록번호 684-88-02385</p><p>대구 서구 서대구로63길 19-1 | <a href="tel:050713178315">0507-1317-8315</a> | 09:00~18:00</p><p>방문 통계 확인을 위해 쿠키와 구글 애널리틱스를 사용할 수 있습니다.</p></div></footer>
+<footer><div class="in"><p>(주)팔팔모토컴퍼니 | 대표자 황지훈 | 사업자등록번호 684-88-02385</p><p>대구 서구 서대구로63길 19-1 | <a href="tel:050713178315">0507-1317-8315</a> | 09:00~18:00</p><p>방문 통계 확인을 위해 쿠키와 구글 애널리틱스, 메타 픽셀을 사용할 수 있습니다.</p></div></footer>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-V1T8Y13FCP"></script>
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-V1T8Y13FCP');
@@ -147,4 +147,10 @@ $('.nav.p').onclick=()=>go(cur-1);$('.nav.x').onclick=()=>go(cur+1);t.forEach((b
 r.addEventListener('keydown',e=>{const k={ArrowLeft:-1,ArrowRight:1}[e.key];if(k){e.preventDefault();go(cur+k)}});
 }
 }
-</script></body></html>
+</script><!-- 메타 픽셀: 방문은 PageView, 전화 버튼은 Contact로 기록 -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1910880956541453');fbq('track','PageView');
+document.querySelectorAll('a[href^="tel:"]').forEach(a=>a.addEventListener('click',()=>fbq('track','Contact',{content_name:'판매 상품'})));
+</script>
+</body></html>
